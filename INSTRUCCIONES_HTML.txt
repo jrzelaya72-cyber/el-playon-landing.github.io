@@ -1,0 +1,281 @@
+═══════════════════════════════════════════════════════════════════════════════
+           EL PLAYÓN - GUÍA DE USO DEL ARCHIVO HTML
+                    (Sin necesidad de Node.js ni npm)
+═══════════════════════════════════════════════════════════════════════════════
+
+¡PERFECTO! Descargaste el archivo HTML compilado.
+
+Este archivo es TOTALMENTE INDEPENDIENTE:
+✅ No requiere instalación de Node.js
+✅ No requiere npm
+✅ No requiere servidor web
+✅ Funciona en cualquier navegador moderno
+✅ Listo para editar y personalizar
+✅ Listo para publicar en Vercel sin cambios
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 1: CREAR LA ESTRUCTURA DE CARPETAS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. En tu computadora, crea una carpeta llamada:
+   "el-playon-landing"
+
+2. Dentro de esa carpeta, crea EXACTAMENTE estas 2 subcarpetas:
+   ├── images/
+   └── videos/
+
+RESULTADO FINAL:
+el-playon-landing/
+├── el-playon-landing.html (el archivo que descargaste)
+├── images/               (crear carpeta vacía)
+└── videos/               (crear carpeta vacía)
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 2: AGREGAR LAS IMÁGENES
+═══════════════════════════════════════════════════════════════════════════════
+
+Dentro de la carpeta "images/" coloca EXACTAMENTE estos archivos:
+
+NOMBRE EXACTO DEL ARCHIVO:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+principal.jpeg              ← Imagen principal (hero background)
+img-2.jpeg                  ← Imagen galería 1
+img-3.jpeg                  ← Imagen galería 2
+img-4.jpeg                  ← Imagen galería 3
+img-5.jpeg                  ← Imagen galería 4
+img-6.jpeg                  ← Imagen galería 5
+img-7.jpeg                  ← Imagen galería 6
+img-8.jpeg                  ← Imagen galería 7
+img-9.jpeg                  ← Imagen galería 8
+img-10.jpeg                 ← Imagen galería 9
+img-11.jpeg                 ← Imagen galería 10
+rosaura.jpeg                ← Foto de Rosaura Cerrato
+
+IMPORTANTE: 
+- Los nombres DEBEN ser exactamente así (mayúsculas/minúsculas importan)
+- Deben estar en formato .jpeg
+- Si tus imágenes son .jpg o .png, cámbiales la extensión o renómbralas
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 3: AGREGAR EL VIDEO
+═══════════════════════════════════════════════════════════════════════════════
+
+Dentro de la carpeta "videos/" coloca:
+
+NOMBRE EXACTO:
+━━━━━━━━━━━━━━━
+reel.mp4                    ← Video del reel del terreno
+
+El video DEBE ser:
+- En formato MP4 (.mp4)
+- No debe pesar más de 50 MB idealmente
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 4: ABRIR EL SITIO EN TU NAVEGADOR
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Ve a la carpeta "el-playon-landing"
+2. Haz doble clic en el archivo "el-playon-landing.html"
+3. Se abrirá automáticamente en tu navegador
+4. ¡Verás el sitio web en vivo! ✅
+
+RESULTADO ESPERADO:
+- Imagen principal en el hero (background)
+- Video reproducible
+- 10 imágenes en la galería
+- Foto de Rosaura en el perfil
+- Todo responsivo en mobile
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 5: PERSONALIZAR EL CONTENIDO (OPCIONAL)
+═══════════════════════════════════════════════════════════════════════════════
+
+Abre el archivo HTML con un editor de texto (Notepad, VS Code, etc.):
+
+1. CAMBIAR NÚMERO WHATSAPP:
+   Busca: "50492674803"
+   Reemplaza por: tu número
+
+2. CAMBIAR EMAIL:
+   Busca: "rosaura@rgpropuesta.hn"
+   Reemplaza por: email correcto
+
+3. CAMBIAR NOMBRE:
+   Busca: "Lic. Rosaura Cerrato"
+   Reemplaza por: nombre del agente
+
+4. CAMBIAR TEXTO:
+   - Busca la palabra/frase en el HTML
+   - Reemplázala por tu texto
+
+5. Guarda el archivo y actualiza el navegador (Ctrl+R o Cmd+R)
+
+═══════════════════════════════════════════════════════════════════════════════
+PASO 6: PUBLICAR EN VERCEL (GRATIS - 30 SEGUNDOS)
+═══════════════════════════════════════════════════════════════════════════════
+
+OPCIÓN A: Con GitHub (Recomendado)
+
+1. Ve a https://github.com/signup (crea cuenta gratuita)
+
+2. Crea un repositorio nuevo:
+   - Click "+" → "New repository"
+   - Nombre: "el-playon-landing"
+   - Elige "Public"
+   - Click "Create repository"
+
+3. Sube tu carpeta (arrastra los archivos a GitHub web o usa Git CLI)
+
+4. Ve a https://vercel.com/new
+   - Click "Import Project"
+   - Selecciona tu repositorio
+   - Click "Deploy"
+
+   ¡En 30 segundos tu sitio estará en vivo!
+   URL: https://el-playon-landing.vercel.app (ejemplo)
+
+OPCIÓN B: Deploy directo sin GitHub
+
+1. Ve a https://vercel.com/new
+2. Arrastra tu carpeta "el-playon-landing" al área de upload
+3. Click "Deploy"
+4. ¡Listo!
+
+═══════════════════════════════════════════════════════════════════════════════
+ESTRUCTURA FINAL ESPERADA
+═══════════════════════════════════════════════════════════════════════════════
+
+el-playon-landing/
+├── el-playon-landing.html           (único archivo HTML)
+├── images/
+│   ├── principal.jpeg
+│   ├── img-2.jpeg
+│   ├── img-3.jpeg
+│   ├── img-4.jpeg
+│   ├── img-5.jpeg
+│   ├── img-6.jpeg
+│   ├── img-7.jpeg
+│   ├── img-8.jpeg
+│   ├── img-9.jpeg
+│   ├── img-10.jpeg
+│   ├── img-11.jpeg
+│   └── rosaura.jpeg
+└── videos/
+    └── reel.mp4
+
+═══════════════════════════════════════════════════════════════════════════════
+SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+PROBLEMA: Las imágenes no cargan (aparecen grises/borrados)
+→ Solución: Verifica que:
+   1. Los archivos estén en la carpeta "images/"
+   2. Los nombres sean EXACTOS (mayúsculas/minúsculas importan)
+   3. Las extensiones sean .jpeg
+   4. Abre la carpeta desde el navegador: File → Open Folder
+
+PROBLEMA: El video no se reproduce
+→ Solución:
+   1. Verifica que sea formato MP4
+   2. Que esté en la carpeta "videos/"
+   3. Que el archivo no esté dañado (prueba reproducirlo localmente)
+   4. Comprueba que el navegador soporta MP4
+
+PROBLEMA: WhatsApp no abre
+→ Solución:
+   1. Verifica el número de teléfono
+   2. Prueba en otro navegador
+   3. Algunos navegadores bloquean links de WhatsApp por defecto
+
+PROBLEMA: Cambios no se ven
+→ Solución:
+   1. Guarda el archivo HTML
+   2. Presiona Ctrl+R (Windows) o Cmd+R (Mac) en el navegador
+   3. Borra el caché: Ctrl+Shift+Del
+   4. Cierra y reabre el navegador
+
+═══════════════════════════════════════════════════════════════════════════════
+RENOMBRAR IMÁGENES (Si no tienen los nombres correctos)
+═══════════════════════════════════════════════════════════════════════════════
+
+Si tus imágenes tienen otros nombres, cámbialos así:
+
+Windows:
+1. Click derecho en el archivo
+2. "Rename" (Renombrar)
+3. Cambia el nombre al exacto (ej: img-2.jpeg)
+
+Mac/Linux:
+1. Selecciona archivo
+2. Click derecho → "Rename"
+3. Escribe el nombre exacto
+
+O usa un programa como Bulk Rename Utility (gratuito)
+
+═══════════════════════════════════════════════════════════════════════════════
+CARACTERÍSTICAS QUE INCLUYE
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Hero Section
+   - Imagen principal como background
+   - Texto superpuesto profesional
+   - Botón WhatsApp que abre chat directo
+   - 4 métricas clave
+
+✅ Video
+   - Reel del terreno integrado
+   - Reproducción responsiva
+   - Controles de video
+
+✅ Galería
+   - 10 imágenes aéreas
+   - Grid responsivo
+
+✅ Componentes
+   - 6 beneficios con iconos
+   - 4 especificaciones técnicas
+   - Perfil de Rosaura Cerrato
+   - Formulario de contacto
+
+✅ Responsive
+   - Perfectamente en mobile
+   - Tablet
+   - Desktop
+
+✅ SEO
+   - Meta tags optimizados
+   - Open Graph para redes sociales
+
+═══════════════════════════════════════════════════════════════════════════════
+CONTACTO ROSAURA
+═══════════════════════════════════════════════════════════════════════════════
+
+📱 WhatsApp: +504 9267-4803
+✉️ Email: rosaura@rgpropuesta.hn
+🔵 Facebook: facebook.com/rgpropuestainmobiliaria
+📷 Instagram: instagram.com/rgpropuestainmobiliaria
+
+═══════════════════════════════════════════════════════════════════════════════
+PRÓXIMOS PASOS RÁPIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. ✅ Crea carpetas: images/ y videos/
+2. ✅ Coloca imágenes con nombres exactos
+3. ✅ Coloca video reel.mp4
+4. ✅ Abre el HTML en navegador (doble clic)
+5. ✅ Verifica que todo cargue correctamente
+6. ✅ Personaliza si lo deseas
+7. ✅ Publica en Vercel (gratis)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+¡Tu sitio web profesional está 100% listo! 🚀
+
+No necesitas instalar nada. Solo:
+1. Crear carpetas
+2. Agregar imágenes
+3. Abrir HTML
+4. ¡Disfrutar!
+
+Construido con ❤️ usando HTML5 + CSS3 + JavaScript
+Optimizado para conversión | Responsive | Profesional
